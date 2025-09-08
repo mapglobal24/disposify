@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private areas (if any)
+Disallow: /_next/
+Disallow: /api/
+
+# Allow important pages
+Allow: /
+Allow: /about
+Allow: /contact
+Allow: /custom-branding
+Allow: /products/
+
+# Sitemap locations
+Sitemap: https://disposify.co.uk/sitemap-index.xml
+Sitemap: https://disposify.co.uk/sitemap.xml
+Sitemap: https://disposify.co.uk/sitemap-products.xml
+
+# Crawl delay (optional - be respectful to servers)
+Crawl-delay: 1
