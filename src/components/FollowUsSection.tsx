@@ -21,7 +21,7 @@ export default function FollowUsSection() {
           {/* Social Media Buttons */}
           <div className="flex flex-wrap justify-center items-center gap-3 sm:gap-4 md:gap-6 mb-8 sm:mb-12">
             <a
-              href="#"
+              href="https://www.instagram.com/disposifyuk/"
               className="inline-flex items-center gap-1.5 sm:gap-2 px-4 sm:px-6 py-2.5 sm:py-3 border border-gray-300 rounded-full text-[#87BD41] font-light hover:border-[#87BD41] hover:bg-[#87BD41] hover:text-white transition-all duration-300 group text-sm sm:text-base"
             >
               Instagram
@@ -33,7 +33,7 @@ export default function FollowUsSection() {
           
             
             <a
-              href="#"
+              href="https://www.facebook.com/profile.php?id=61579324053681"
               className="inline-flex items-center gap-1.5 sm:gap-2 px-4 sm:px-6 py-2.5 sm:py-3 border border-gray-300 rounded-full text-[#87BD41] font-light hover:border-[#87BD41] hover:bg-[#87BD41] hover:text-white transition-all duration-300 group text-sm sm:text-base"
             >
               Facebook
@@ -45,10 +45,10 @@ export default function FollowUsSection() {
             <span className="text-2xl sm:text-3xl md:text-4xl font-light text-[#87BD41] mx-2 sm:mx-4">&</span>
             
             <a
-              href="#"
+              href="https://www.instagram.com/disposifyuk/"
               className="inline-flex items-center gap-1.5 sm:gap-2 px-4 sm:px-6 py-2.5 sm:py-3 border border-gray-300 rounded-full text-[#87BD41] font-light hover:border-[#87BD41] hover:bg-[#87BD41] hover:text-white transition-all duration-300 group text-sm sm:text-base"
             >
-              Twitter
+              Instagram
               <svg className="w-3.5 sm:w-4 h-3.5 sm:h-4 group-hover:rotate-45 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16l4-16m2 16l4-16M6 12h16" />
               </svg>
